@@ -14,9 +14,14 @@ Em um ou dois minutos o site fica no endereço que o GitHub mostrar nessa tela.
 
 ## Usar o domínio juliojohn.com
 
-1. Em Settings → Pages → Custom domain, digite `juliojohn.com` e salve (isso cria o arquivo `CNAME`).
-2. No painel do seu domínio, aponte os registros DNS para o GitHub Pages (registros A para os IPs do GitHub e um CNAME `www` para `SEU-USUARIO.github.io`).
-3. Quando o certificado sair, marque **Enforce HTTPS**.
+O arquivo `CNAME` já contém `juliojohn.com`. Falta configurar o DNS no registrador do domínio:
+
+- 4 registros **A** em `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+- 1 registro **CNAME** em `www`: `juliojohnart.github.io`
+
+Depois, em Settings → Pages, confirme o domínio e marque **Enforce HTTPS** quando o certificado sair.
+
+Links antigos do Adobe Portfolio (`/projects/...`) caem no `404.html`, que redireciona para o case correspondente ou para a home.
 
 ## Editar conteúdo
 

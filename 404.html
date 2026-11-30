@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Júlio John Portfolio</title>
+<script>
+// Old Adobe Portfolio links (juliojohn.com/projects/XXXX, /about...) land here on GitHub Pages.
+// Send them to the matching case in the new single-page site.
+(function(){
+  var map = {
+    "DLmnyG":"ifood-promotion-platform",
+    "4NyweY":"ifood-1-year-free",
+    "Nqb9kg":"ifood-consumer-loyalty",
+    "nJmEzo":"twvc",
+    "qJdW1y":"hack-and-lock"
+  };
+  var parts = location.pathname.split("/").filter(Boolean);
+  var id = "work";
+  if (parts[0] === "projects" && map[parts[1]]) id = map[parts[1]];
+  else if (/^(about|contact)$/i.test(parts[0] || "")) id = "about";
+  location.replace("/#" + id);
+})();
+</script>
+<style>html,body{background:#1d1d21;color:#eeece7;font-family:system-ui,sans-serif}</style>
+</head>
+<body><p style="padding:20px"><a href="/" style="color:inherit">Júlio John Portfolio</a></p></body>
+</html>
