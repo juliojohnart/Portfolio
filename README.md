@@ -21,7 +21,7 @@ O arquivo `CNAME` já contém `juliojohn.com`. Falta configurar o DNS no registr
 
 Depois, em Settings → Pages, confirme o domínio e marque **Enforce HTTPS** quando o certificado sair.
 
-Links antigos do Adobe Portfolio (`/projects/...`) caem no `404.html`, que redireciona para o case correspondente ou para a home.
+Links antigos do ArtStation (`/projects/...`) caem no `404.html`, que redireciona para o case correspondente ou para a home.
 
 ## Editar conteúdo
 
